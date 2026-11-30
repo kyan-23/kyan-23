@@ -6,4 +6,4 @@ I am currently a Junior enrolled in Sandra Day O'Connor High School interested i
 - 🛠️ Learning and applying CAD software and Python
 - 🏆 Competing in model rocketry such as TARC and Science Olympiad
 
-  [![My Skills](https://skillicons.dev/icons?i=js,html,css,java,python)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=js,html,css,java,python,vscode,obsidian,mac)](https://skillicons.dev)
